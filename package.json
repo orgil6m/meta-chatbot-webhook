@@ -1,0 +1,24 @@
+{
+  "name": "meta-chatbot-webhook",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.12.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-async-handler": "^1.2.0",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "cross-env": "^10.0.0",
+    "nodemon": "^3.1.10"
+  },
+  "description": "Minimal, production-lean template for Facebook Messenger and Instagram Messaging webhooks. Clean structure, small functions, no fluff.",
+  "author": "",
+  "license": "ISC"
+}
